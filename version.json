@@ -1,0 +1,419 @@
+{
+ "version": 1,
+ "date": "2026-11-27 16:04",
+ "note": "première version",
+ "firmware": {
+  "path": "firmware.bin",
+  "size": 1296672,
+  "sha256": "8d29edbd8595e480447e41c5b2e51e58b5c867cded8acd8f69d71bf227e1590a",
+  "app": "ed72b9f25be2ade465b7aa7a475f95b174925952b0a5c04511450d12ef06f0a5",
+  "env": "release"
+ },
+ "files": [
+  {
+   "path": "a/activites.json",
+   "size": 7118,
+   "sha256": "e753512b7a7b93306d460f3cbdc2a2afcc427aad057a70e7cc4ebb0cceb336de"
+  },
+  {
+   "path": "a/bonhomme_0_repos.kci",
+   "size": 17310,
+   "sha256": "964076571e53245c85a39373ec525a71c76ffaf25538d59165e2fbe25117ea93"
+  },
+  {
+   "path": "a/bonhomme_1_tapote.kci",
+   "size": 32270,
+   "sha256": "1a3bd572ebe69ee652a777a4a2acf6eed2d621e29e6d1085b35eed1f0128b3d6"
+  },
+  {
+   "path": "a/bonhomme_2_fier.kci",
+   "size": 33238,
+   "sha256": "cf41a21c15d86ee458cb7eaea9b673d6f92c961436c81eb4589611ae05ef9d04"
+  },
+  {
+   "path": "a/bougie_0_entree.kci",
+   "size": 13832,
+   "sha256": "6d0f02337cdfe2cb86e5475b690ab0cde16c1b0197d18b640038db7d38ea8f5a"
+  },
+  {
+   "path": "a/bougie_1_lit.kci",
+   "size": 14090,
+   "sha256": "51b1cbd3892c59f17933990d23ebf711418524df05215f6409c354a0045c12fd"
+  },
+  {
+   "path": "a/bougie_2_sortie.kci",
+   "size": 17232,
+   "sha256": "b56b4b535d4848cc07ba772f5240d40d35b65cf2a8b428f23d5f93d8db96c5fe"
+  },
+  {
+   "path": "a/boule_1_neige.kci",
+   "size": 44462,
+   "sha256": "1336765c2f29655ec5b5b69f12563d6d735353cb6079df836b072d3608914417"
+  },
+  {
+   "path": "a/bronzette_0_entree.kci",
+   "size": 13504,
+   "sha256": "35908c096a2b5edefb823d6771495aa17879cb7763177f44a8cdc596583e964b"
+  },
+  {
+   "path": "a/bronzette_1_soleil.kci",
+   "size": 13440,
+   "sha256": "bf9741a4260acf3176dbd0984bee11b9c609a9364a27cd733080dd75c1a65825"
+  },
+  {
+   "path": "a/bronzette_2_sortie.kci",
+   "size": 18710,
+   "sha256": "13065d3def1a8835492b78cf4eff0bc142be3e3d5eee3838b6b4e719a89e44da"
+  },
+  {
+   "path": "a/chocolat_0_entree.kci",
+   "size": 13344,
+   "sha256": "6e5b3a86c2d4d2eecccb83ea2c280657e030f06445fd07626eefcbf7116cf4c5"
+  },
+  {
+   "path": "a/chocolat_1_boit.kci",
+   "size": 27812,
+   "sha256": "81f45ec5e13999e867ad29b618898153d5d50a0245eba870e67bb189f1f608ca"
+  },
+  {
+   "path": "a/chocolat_2_sortie.kci",
+   "size": 11520,
+   "sha256": "4d653cd6dcf4fc55bb53d389b8d0ec7663c0bc6c31e4ae5be09d2298ed654b91"
+  },
+  {
+   "path": "a/coucou_1_salue.kci",
+   "size": 23190,
+   "sha256": "762508881677d36f7a9bb8db3f538f4d3060c77880337231855140c8e3724bbe"
+  },
+  {
+   "path": "a/couronne_1_rattrape.kci",
+   "size": 46866,
+   "sha256": "49e29e82a0014f54e2fde7881158cad429b14995b07faca4f1c2e629316529e1"
+  },
+  {
+   "path": "a/danse_1_neige.kci",
+   "size": 33634,
+   "sha256": "53b54267d5155973bf4adae0ede3984d39edcba47a4bde4ace115b650e8b379e"
+  },
+  {
+   "path": "a/dodo_1_dort.kci",
+   "size": 23924,
+   "sha256": "37325ec09891489fca0b849d6ac3685f2d8818c646b9ffbb21c6151b03900ef5"
+  },
+  {
+   "path": "a/epee_0_entree.kci",
+   "size": 12646,
+   "sha256": "4bc0f3e2a36b5220d88d395f392a3cf383bc04783bbaab1998f688c1eae6aab7"
+  },
+  {
+   "path": "a/epee_1_escrime.kci",
+   "size": 13390,
+   "sha256": "ed104a540936ae63518a65ff4c3a5eca1eca079df5d3651f5009f2de56e0ddb3"
+  },
+  {
+   "path": "a/epee_2_sortie.kci",
+   "size": 11376,
+   "sha256": "32d0a0f1e4d162dab7b79c3b68d56d357feac78f02276b0190ce7bdd79d24af0"
+  },
+  {
+   "path": "a/etoiles_1_compte.kci",
+   "size": 23484,
+   "sha256": "9c77eb31978c8cd2ed3e6f452370be73a9c6ddf56a9bffcd8e9929df26a1da13"
+  },
+  {
+   "path": "a/flaques_1_saute.kci",
+   "size": 34264,
+   "sha256": "3dcba72b07529b82c34a10bd42f7365258e4b9245019f2e0180f57fbdc471c34"
+  },
+  {
+   "path": "a/geste_B0_toilette.kci",
+   "size": 21096,
+   "sha256": "87fadec5d3d6e1bd4795c73ade8cac0ffa42d0aa0e65565d8333df8ca48819f5"
+  },
+  {
+   "path": "a/geste_B1_lunettes.kci",
+   "size": 28192,
+   "sha256": "846df3783036d1134a7cbdde23365797874cbaa29825f126584fa78ad2e00f2e"
+  },
+  {
+   "path": "a/geste_B1_regard.kci",
+   "size": 21086,
+   "sha256": "6f4eb72348b33a999b83006912819d130674407a94d27bbc2d98c5dc4aac22b9"
+  },
+  {
+   "path": "a/geste_B2_ciel.kci",
+   "size": 33954,
+   "sha256": "98a3d8a41c1aae9778ce567938931156823ec9fa9057c0f58d073eccdcb75dcc"
+  },
+  {
+   "path": "a/geste_B2_regard.kci",
+   "size": 32794,
+   "sha256": "dde9071485f3afd68aa0583ba5c196045e84828ac9ab3d44e8ea8b529ac3f8e8"
+  },
+  {
+   "path": "a/geste_B4_frisson.kci",
+   "size": 28248,
+   "sha256": "163e027c8be915fa696469292f78ce7ee5738abdd14f38d2ec60a8d30082f53f"
+  },
+  {
+   "path": "a/geste_B4_regard.kci",
+   "size": 13526,
+   "sha256": "b34d9e8ed37b0b54dcdc3af4ee64998bf58f8e3a5a476ecce3dcc682d0e8b175"
+  },
+  {
+   "path": "a/geste_B5_regard.kci",
+   "size": 11246,
+   "sha256": "ceea741380e39dfb0a5dfb83346e3310e37206d0b1f4a7ac6d407d7b0838fa47"
+  },
+  {
+   "path": "a/geste_B5_scrute.kci",
+   "size": 24876,
+   "sha256": "7744d4e65766afeec6ec8d48b61ab356a99144441eba218b519176aca4313fdc"
+  },
+  {
+   "path": "a/geste_B6_baille.kci",
+   "size": 11220,
+   "sha256": "6db1bf940ce9e68213555412af76c253225e4624b1cd49eb2712b1acefa272fe"
+  },
+  {
+   "path": "a/geste_B6_regard.kci",
+   "size": 10564,
+   "sha256": "476ca97d9c9525730f7009a65e6da4020932d168454a84af30edf428e920853f"
+  },
+  {
+   "path": "a/geste_dodo_remue.kci",
+   "size": 20606,
+   "sha256": "5ba0b795f1ce9e7f8ee0851b27a62a9d6c23a2f30de68bbb34e276617a63e756"
+  },
+  {
+   "path": "a/geste_neige_regard.kci",
+   "size": 15140,
+   "sha256": "37b672e870c49827ef3d212b04b75e1c3eaf2f448579f4c406cf62feed0ffde9"
+  },
+  {
+   "path": "a/geste_neige_souffle.kci",
+   "size": 16218,
+   "sha256": "ec3a9169549f8c25868b9943ab75782907ce69f14f7017b910f588d62c75821b"
+  },
+  {
+   "path": "a/lanterne_1_regarde.kci",
+   "size": 22900,
+   "sha256": "21f9899eac9d46d36d2e347ae66b7b5b701653bce2ba6ddfb5ffc40a7616016a"
+  },
+  {
+   "path": "a/lanterne_2_sursaut.kci",
+   "size": 24534,
+   "sha256": "f206158f896b87b19d18adb666df253a273d2ffa8e259c2a8131b1c3da54feb5"
+  },
+  {
+   "path": "a/lecture_0_entree.kci",
+   "size": 25722,
+   "sha256": "612c3bcdd41fbafeb4fb714b2e243fd9747efb8e6b19494c93255ca5e5cc7a45"
+  },
+  {
+   "path": "a/lecture_1_lit.kci",
+   "size": 36432,
+   "sha256": "169ffb0e7c60c04c00002ef00793e443b9be6039f961fbfc2bd718429e3a5e05"
+  },
+  {
+   "path": "a/lecture_2_sortie.kci",
+   "size": 23626,
+   "sha256": "7a5d92475db0b3afc01002779cf7fed613e7ccf04e450ba6cb4533306491792b"
+  },
+  {
+   "path": "a/longuevue_0_entree.kci",
+   "size": 12162,
+   "sha256": "912587af34e1f71d79f445f87aba370dd990dcdf04b9e9d2df339ae3e5c7df73"
+  },
+  {
+   "path": "a/longuevue_1_observe.kci",
+   "size": 16210,
+   "sha256": "ac87a24c35f73ef443be9ad7015d71cc2c6118cd08ccbf0d6554114b3bec0778"
+  },
+  {
+   "path": "a/longuevue_2_emerveille.kci",
+   "size": 15840,
+   "sha256": "d80fb27a258e71d59187d8cbfab26cee5468a6845b81e9dd11d29b00950f1b73"
+  },
+  {
+   "path": "a/longuevue_3_sortie.kci",
+   "size": 12490,
+   "sha256": "7339f9053fb74326db3fc41a8edcf9856fd40c0822454d0aab93bf425fecc23e"
+  },
+  {
+   "path": "a/marche_B0.kci",
+   "size": 11134,
+   "sha256": "6142d720bf6d1530b8c9255a5c517677be3405486873b91f402c1c91da20b433"
+  },
+  {
+   "path": "a/marche_B1.kci",
+   "size": 11788,
+   "sha256": "7e4bc9e74d7e8af5d61ff0cbbb5dc96ba2b2bcc8cb7a80d96eef4e0a8a77aa50"
+  },
+  {
+   "path": "a/marche_B2.kci",
+   "size": 17938,
+   "sha256": "5d985e4b60ea3041eef5e5a36cd185d3d00a4ba6b61ce9a6088ebcc887a656a3"
+  },
+  {
+   "path": "a/marche_B4.kci",
+   "size": 15766,
+   "sha256": "9775fbb97ac930790a52ad694106b73775ee287bfd0ca1550e99264ca2b93937"
+  },
+  {
+   "path": "a/marche_B5.kci",
+   "size": 12126,
+   "sha256": "77c7cff143d6c2e401a06dca8d3526b8edef65e6123597354af37af885015158"
+  },
+  {
+   "path": "a/marche_B6.kci",
+   "size": 11886,
+   "sha256": "728dd0aaddeb5b24e425da5d1d35796550abd804e0e17a219ef819b3a9dbc404"
+  },
+  {
+   "path": "a/parapluie_eclair_sursaut.kci",
+   "size": 18142,
+   "sha256": "c2bacff0ed1f17129b312800e206a1c762ff384d70d2a1b3463413c2bd180daa"
+  },
+  {
+   "path": "a/peche_0_entree.kci",
+   "size": 19454,
+   "sha256": "3e3d420c3e1a0d40db06f1a4250d9000755edc454b52fa8e826ed192944be101"
+  },
+  {
+   "path": "a/peche_1_lancer.kci",
+   "size": 17516,
+   "sha256": "6ba3454ff25cd690075567820403f02341c0038beb0c7b772c879c0e13db90c4"
+  },
+  {
+   "path": "a/peche_2_attente.kci",
+   "size": 12752,
+   "sha256": "b7c0b9d884b4c15c2962a290dd84d3ea75208fefc84d9627c3398fb41931c06e"
+  },
+  {
+   "path": "a/peche_3_prise.kci",
+   "size": 44838,
+   "sha256": "6f7b20d2d8a3a311d85861bd4f4511094a2c8fc73abb146c1d663056671fc51f"
+  },
+  {
+   "path": "a/peche_4_sortie.kci",
+   "size": 18356,
+   "sha256": "0b52a0d470d1bcc51814c0a9c89d65b07ac7c1a6ecc7b50c71946d665821afbc"
+  },
+  {
+   "path": "c/brouillard.kci",
+   "size": 64010,
+   "sha256": "934eada1d8cb5687c4a0e53455d5fd902ba9956848434ce940ca981d03124354"
+  },
+  {
+   "path": "c/coucher.kci",
+   "size": 64010,
+   "sha256": "a7f78da397d3ad7d3c2bd54db9ed9f640435f47ba003b1202dc4c34d5c263bce"
+  },
+  {
+   "path": "c/gris.kci",
+   "size": 64010,
+   "sha256": "6576bd7c0e54a7a397a8a3b028521908fbfc286cb95e303a16fb24d634b73bd9"
+  },
+  {
+   "path": "c/jour.kci",
+   "size": 64010,
+   "sha256": "78c40a88f0299ccd5e7cfb2078233ffa95952911351a0eef0f7e0adfd21442b2"
+  },
+  {
+   "path": "c/nuit.kci",
+   "size": 64010,
+   "sha256": "f02674699ed46e1cc797dd1c656227ba65a3c65255ab9f840bb408c78b5cd9de"
+  },
+  {
+   "path": "c/orage_calme.kci",
+   "size": 64010,
+   "sha256": "3f61e2046d50814aad0d8fa6cc8a96acda9b2da0fd4acf0f0e1992b07aabbd71"
+  },
+  {
+   "path": "c/orage_eclair.kci",
+   "size": 64010,
+   "sha256": "65b781115f8221ebb71aa078b2823912c484793601b0f4c03e9253dc94fa67b2"
+  },
+  {
+   "path": "c/pluie.kci",
+   "size": 64010,
+   "sha256": "19b8ce3be0fe76e5bdc75792e67caf576e5c94640411ffc960f869baf5e6e74d"
+  },
+  {
+   "path": "o/B0.kci",
+   "size": 11138,
+   "sha256": "fe37a4fc751e27835fa9ee303093bdc4acf542b4e65c5d80f99b635b7e080ecf"
+  },
+  {
+   "path": "o/B1.kci",
+   "size": 11530,
+   "sha256": "884ba6b7d90d4b38c745f0f2d23f0e99d9f9743b1622442795ee81e3bdd6f6b4"
+  },
+  {
+   "path": "o/B2.kci",
+   "size": 17490,
+   "sha256": "e0282e0056ebffaaf463f56a2d675165614e883fc3de10f65d07dc8abef4624c"
+  },
+  {
+   "path": "o/B3.kci",
+   "size": 11388,
+   "sha256": "0efc5b749634ab7ec5fdf299d53c69396d6a05b968ef1d2fba1ef3aa5caffd15"
+  },
+  {
+   "path": "o/B4.kci",
+   "size": 15652,
+   "sha256": "b0c0dce0e0dc8a8f4c579fa384467a4bf52e3bb0435f880a2850cee7b7d3f159"
+  },
+  {
+   "path": "o/B5.kci",
+   "size": 12558,
+   "sha256": "5db5b55e47806e8d6b8bb910a8d6c660f47aa101d1436016efa31b5e35d9f3a6"
+  },
+  {
+   "path": "o/B6.kci",
+   "size": 11782,
+   "sha256": "c035b5243f62780cbfe03831e04ca594ae5026051e993b95fd12460e997a7d33"
+  },
+  {
+   "path": "p/automne.kci",
+   "size": 94854,
+   "sha256": "ba15528a088b5c16baee8795ffb042badeec22744306f0a238d7e068f01bfa5a"
+  },
+  {
+   "path": "p/hiver.kci",
+   "size": 91894,
+   "sha256": "67febf710c43539f23dac8018c7eb6adc742c85ba806102a096433eff59820df"
+  },
+  {
+   "path": "x/cerf_volant.kci",
+   "size": 480,
+   "sha256": "58756af276060ad6ce00f33a332df6a416e244dedebe5f47a87031c417f2e0a0"
+  },
+  {
+   "path": "x/hibou_pose.kci",
+   "size": 2546,
+   "sha256": "8e12ecc853c04ac2770b11326fad8b7525ebef5b7d8017510d143267646541c2"
+  },
+  {
+   "path": "x/hibou_vol.kci",
+   "size": 3160,
+   "sha256": "2c61da45eff2612a479f44d7092bacd61f21b56d3abaad2ec25fd56b406a403f"
+  },
+  {
+   "path": "x/koi.kci",
+   "size": 1984,
+   "sha256": "0bd18bcae1f152013e0894f2de079358d1f7ee01349c9c3f52708d9542c27ad9"
+  },
+  {
+   "path": "x/papillon.kci",
+   "size": 724,
+   "sha256": "65875c1865e434a2f0ddba8b2893d4cf3fdf233d81f6c9a0499132403cb4505b"
+  },
+  {
+   "path": "x/poisson.kci",
+   "size": 324,
+   "sha256": "8b8ceb5b307c0aba12d57c0dc199775c1177f1b7869cbfa9059d823927c160cb"
+  }
+ ]
+}
