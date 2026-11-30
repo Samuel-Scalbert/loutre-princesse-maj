@@ -1,34 +1,34 @@
 {
- "version": 1,
- "date": "2026-11-27 16:04",
- "note": "première version",
+ "version": 2,
+ "date": "2026-11-30 11:31",
+ "note": "marche en écharpe, sieste en charge, printemps et été, nouveaux gestes",
  "firmware": {
   "path": "firmware.bin",
-  "size": 1296672,
-  "sha256": "8d29edbd8595e480447e41c5b2e51e58b5c867cded8acd8f69d71bf227e1590a",
-  "app": "ed72b9f25be2ade465b7aa7a475f95b174925952b0a5c04511450d12ef06f0a5",
+  "size": 1298208,
+  "sha256": "3ee5e0c453b763df5a191cc67f6a7779ce046e7d01dfe316cc3766e63fe9886b",
+  "app": "1c17309d6a5e94916155cfaa36245dba1f264501f6c85a2ba77e08ea3b63fe5d",
   "env": "release"
  },
  "files": [
   {
    "path": "a/activites.json",
-   "size": 7118,
-   "sha256": "e753512b7a7b93306d460f3cbdc2a2afcc427aad057a70e7cc4ebb0cceb336de"
+   "size": 10115,
+   "sha256": "ceeb3e3c33f197a273b340ba1294af54a3fcb8eec34d419a777f2e79cda7446b"
   },
   {
    "path": "a/bonhomme_0_repos.kci",
-   "size": 17310,
-   "sha256": "964076571e53245c85a39373ec525a71c76ffaf25538d59165e2fbe25117ea93"
+   "size": 11596,
+   "sha256": "6df511a796376ec7165efc9395e2c24596c980b26bbd3eb90c671be78ff422c9"
   },
   {
    "path": "a/bonhomme_1_tapote.kci",
-   "size": 32270,
-   "sha256": "1a3bd572ebe69ee652a777a4a2acf6eed2d621e29e6d1085b35eed1f0128b3d6"
+   "size": 21576,
+   "sha256": "3a351b4acad39b586f0dd99f587f6841aa0a924a44aef267a50acf2882137336"
   },
   {
    "path": "a/bonhomme_2_fier.kci",
-   "size": 33238,
-   "sha256": "cf41a21c15d86ee458cb7eaea9b673d6f92c961436c81eb4589611ae05ef9d04"
+   "size": 22030,
+   "sha256": "fcdf57362292254f6e605a8f6cfa1ac2db12e07802c7aa56321dcb1d5484bc0c"
   },
   {
    "path": "a/bougie_0_entree.kci",
@@ -47,8 +47,8 @@
   },
   {
    "path": "a/boule_1_neige.kci",
-   "size": 44462,
-   "sha256": "1336765c2f29655ec5b5b69f12563d6d735353cb6079df836b072d3608914417"
+   "size": 30150,
+   "sha256": "46cf11976f6b075ff3ad38ee7203da5ecf790965ff02975ce82f3fb455875913"
   },
   {
    "path": "a/bronzette_0_entree.kci",
@@ -92,8 +92,8 @@
   },
   {
    "path": "a/danse_1_neige.kci",
-   "size": 33634,
-   "sha256": "53b54267d5155973bf4adae0ede3984d39edcba47a4bde4ace115b650e8b379e"
+   "size": 22332,
+   "sha256": "7e1157ce549477c448b85772d07bf0e4b64cf61d08ae03387d6ff2d93e5ef80a"
   },
   {
    "path": "a/dodo_1_dort.kci",
@@ -121,14 +121,64 @@
    "sha256": "9c77eb31978c8cd2ed3e6f452370be73a9c6ddf56a9bffcd8e9929df26a1da13"
   },
   {
+   "path": "a/fatigue_B0.kci",
+   "size": 9564,
+   "sha256": "b3bf472f56d9f6a1b4c65aa6cc52138141aead031b23b9ac2e7ea08d20fa2065"
+  },
+  {
+   "path": "a/fatigue_B1.kci",
+   "size": 9904,
+   "sha256": "28f320ab48db06a6536e2305d0e37fd19f98537dce6241b9755824b007646f59"
+  },
+  {
+   "path": "a/fatigue_B2.kci",
+   "size": 14942,
+   "sha256": "a4aab81c33174c62faff19008706ea6d24bfa82196e61f3561a07460b4157e51"
+  },
+  {
+   "path": "a/fatigue_B3.kci",
+   "size": 10224,
+   "sha256": "86d4fc65710a4e951f8a7541fa6c18fb99cda0de661f90d716c9a0d6f6dc22e8"
+  },
+  {
+   "path": "a/fatigue_B4.kci",
+   "size": 13052,
+   "sha256": "fd8892c466088b00ad51883bdcdd71ee4304aa3df20a65749e00e754301109ed"
+  },
+  {
+   "path": "a/fatigue_B5.kci",
+   "size": 10990,
+   "sha256": "3af019b579eeb388669c157ec52f9fa8ed6f941d7e3df7a68065fa1f04b818e2"
+  },
+  {
    "path": "a/flaques_1_saute.kci",
    "size": 34264,
    "sha256": "3dcba72b07529b82c34a10bd42f7365258e4b9245019f2e0180f57fbdc471c34"
   },
   {
+   "path": "a/geste_B0_eternue.kci",
+   "size": 9846,
+   "sha256": "240c00c0c693fe408a0e2f68a548fb8fc5e729ef140903d667e309fe51fa391f"
+  },
+  {
+   "path": "a/geste_B0_oreille.kci",
+   "size": 10052,
+   "sha256": "84193e37b3ff077fc5a5a704a15b4330efa790eb19cd9e877b7e83b9577e7ea8"
+  },
+  {
    "path": "a/geste_B0_toilette.kci",
    "size": 21096,
    "sha256": "87fadec5d3d6e1bd4795c73ade8cac0ffa42d0aa0e65565d8333df8ca48819f5"
+  },
+  {
+   "path": "a/geste_B1_etire.kci",
+   "size": 12220,
+   "sha256": "03fbac551211679f8c35b4de866747b89794005016bf19942e3f915c65fdba57"
+  },
+  {
+   "path": "a/geste_B1_evente.kci",
+   "size": 10756,
+   "sha256": "60feb6022a312a4bf58904a19322a9aa7e8e762dfc8e1899c8cc0aadf2d2eada"
   },
   {
    "path": "a/geste_B1_lunettes.kci",
@@ -146,9 +196,39 @@
    "sha256": "98a3d8a41c1aae9778ce567938931156823ec9fa9057c0f58d073eccdcb75dcc"
   },
   {
+   "path": "a/geste_B2_patte.kci",
+   "size": 16974,
+   "sha256": "6f21cea1f57b65c9522d021c30a859722c571f8ac78842c76dd39d6521ab495f"
+  },
+  {
    "path": "a/geste_B2_regard.kci",
    "size": 32794,
    "sha256": "dde9071485f3afd68aa0583ba5c196045e84828ac9ab3d44e8ea8b529ac3f8e8"
+  },
+  {
+   "path": "a/geste_B2_secoue.kci",
+   "size": 16242,
+   "sha256": "0e55bdaec6a9c3873d304a0a1e60a6d9d9048929af2189508f2cafb8b3019678"
+  },
+  {
+   "path": "a/geste_B3_couronne.kci",
+   "size": 10268,
+   "sha256": "b9ef72d6908624486dbdc39c645b36697c32505b49885d09b654fd311b7e09dd"
+  },
+  {
+   "path": "a/geste_B3_pieds.kci",
+   "size": 10608,
+   "sha256": "285afacd0a2814faee70e23380bb9acb211b98b2ea0d3d2a27892c2664cae59a"
+  },
+  {
+   "path": "a/geste_B4_cape.kci",
+   "size": 10908,
+   "sha256": "b255142bac9d2d21b84cadd7ef49b615da637ce096d585b5a80ec86eb724750d"
+  },
+  {
+   "path": "a/geste_B4_couronne.kci",
+   "size": 14440,
+   "sha256": "d220e3e77db38d4bf5933288f088aa03e04f11c3943cf0595a27cfacd7b21f92"
   },
   {
    "path": "a/geste_B4_frisson.kci",
@@ -159,6 +239,16 @@
    "path": "a/geste_B4_regard.kci",
    "size": 13526,
    "sha256": "b34d9e8ed37b0b54dcdc3af4ee64998bf58f8e3a5a476ecce3dcc682d0e8b175"
+  },
+  {
+   "path": "a/geste_B5_frisson.kci",
+   "size": 9412,
+   "sha256": "b59956c437af2aa3e35873082480548c1d09e1b82172e6b1855c86be4271bdbf"
+  },
+  {
+   "path": "a/geste_B5_leve.kci",
+   "size": 11472,
+   "sha256": "376d566c8e9fb0c13850cd93a2029db50d92c5ac41783e10f73cd5200ce914c9"
   },
   {
    "path": "a/geste_B5_regard.kci",
@@ -176,6 +266,16 @@
    "sha256": "6db1bf940ce9e68213555412af76c253225e4624b1cd49eb2712b1acefa272fe"
   },
   {
+   "path": "a/geste_B6_etire.kci",
+   "size": 12284,
+   "sha256": "f256c3c9ff50215e3bd1e1ffa1d046d283d1b36bf06e989c5f77a64a618f110a"
+  },
+  {
+   "path": "a/geste_B6_etoile.kci",
+   "size": 11496,
+   "sha256": "7487d51a7c4a5281c52bcee267040da0741dfb72058af4b8d8909a9faccc5835"
+  },
+  {
    "path": "a/geste_B6_regard.kci",
    "size": 10564,
    "sha256": "476ca97d9c9525730f7009a65e6da4020932d168454a84af30edf428e920853f"
@@ -187,13 +287,13 @@
   },
   {
    "path": "a/geste_neige_regard.kci",
-   "size": 15140,
-   "sha256": "37b672e870c49827ef3d212b04b75e1c3eaf2f448579f4c406cf62feed0ffde9"
+   "size": 10142,
+   "sha256": "725c67225ef62d362e6830128684ecb262bf7a40b6b49dd9f7e7b7a1e5f238b1"
   },
   {
    "path": "a/geste_neige_souffle.kci",
-   "size": 16218,
-   "sha256": "ec3a9169549f8c25868b9943ab75782907ce69f14f7017b910f588d62c75821b"
+   "size": 10886,
+   "sha256": "4e6098f19f6badcf4d00e56d005ba789ea0cf36c5003512607091d83f98ba169"
   },
   {
    "path": "a/lanterne_1_regarde.kci",
@@ -256,6 +356,11 @@
    "sha256": "5d985e4b60ea3041eef5e5a36cd185d3d00a4ba6b61ce9a6088ebcc887a656a3"
   },
   {
+   "path": "a/marche_B3.kci",
+   "size": 12386,
+   "sha256": "9740328c3255d02279607907d3c07babede44b30967dcfb7b268d5be85216c2f"
+  },
+  {
    "path": "a/marche_B4.kci",
    "size": 15766,
    "sha256": "9775fbb97ac930790a52ad694106b73775ee287bfd0ca1550e99264ca2b93937"
@@ -299,6 +404,16 @@
    "path": "a/peche_4_sortie.kci",
    "size": 18356,
    "sha256": "0b52a0d470d1bcc51814c0a9c89d65b07ac7c1a6ecc7b50c71946d665821afbc"
+  },
+  {
+   "path": "a/sieste_0_entree.kci",
+   "size": 34980,
+   "sha256": "b4f620632742cdecc3d4626e5255497c93e7a0cafd27eb333c54df766814882f"
+  },
+  {
+   "path": "a/sieste_2_sortie.kci",
+   "size": 36946,
+   "sha256": "4cbadb82e21dfef754a8b7a844bb49c3582515b156047b1e4925f7ee413a50a7"
   },
   {
    "path": "c/brouillard.kci",
@@ -381,9 +496,24 @@
    "sha256": "ba15528a088b5c16baee8795ffb042badeec22744306f0a238d7e068f01bfa5a"
   },
   {
+   "path": "p/ete.kci",
+   "size": 96176,
+   "sha256": "e9bc68f2292a7ee688f70b56cd94bea4f5b0f368a2e817ff8e9aff390f615244"
+  },
+  {
    "path": "p/hiver.kci",
    "size": 91894,
    "sha256": "67febf710c43539f23dac8018c7eb6adc742c85ba806102a096433eff59820df"
+  },
+  {
+   "path": "p/printemps.kci",
+   "size": 108810,
+   "sha256": "c1103238fa18f27391b7807eef10240bcf5f9bcbfaa747b96ea433bdca5f710e"
+  },
+  {
+   "path": "x/bonhomme.kci",
+   "size": 756,
+   "sha256": "b302bd2c45a70db37c0a6c6064d50b10278615c392596787f44bc481b0f36462"
   },
   {
    "path": "x/cerf_volant.kci",
