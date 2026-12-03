@@ -1,19 +1,19 @@
 {
- "version": 2,
- "date": "2026-11-30 11:31",
- "note": "marche en écharpe, sieste en charge, printemps et été, nouveaux gestes",
+ "version": 3,
+ "date": "2026-12-03 17:12",
+ "note": "anniversaire, Noël, nouvel an, Saint-Valentin, compagnons de saison",
  "firmware": {
   "path": "firmware.bin",
-  "size": 1298208,
-  "sha256": "3ee5e0c453b763df5a191cc67f6a7779ce046e7d01dfe316cc3766e63fe9886b",
-  "app": "1c17309d6a5e94916155cfaa36245dba1f264501f6c85a2ba77e08ea3b63fe5d",
+  "size": 1304560,
+  "sha256": "b00f5eb21e8fb70cba8d9dbd3336a9b37f1a5037969b1dce4309dbb5e557aa66",
+  "app": "ddeb273dfb51de14bb1ed32f6be8be1830c161198c32846d036a1d02f6d7123d",
   "env": "release"
  },
  "files": [
   {
    "path": "a/activites.json",
-   "size": 10115,
-   "sha256": "ceeb3e3c33f197a273b340ba1294af54a3fcb8eec34d419a777f2e79cda7446b"
+   "size": 11236,
+   "sha256": "6c977980113bae575e8a6078f5e8b107f8335d235207f9f0767aea7e98ef1c48"
   },
   {
    "path": "a/bonhomme_0_repos.kci",
@@ -151,6 +151,46 @@
    "sha256": "3af019b579eeb388669c157ec52f9fa8ed6f941d7e3df7a68065fa1f04b818e2"
   },
   {
+   "path": "a/fete_anniv_gateau.kci",
+   "size": 24526,
+   "sha256": "54e323a93b5c78e56b5a0f726e1148b6b65b2b7db8fb5aa6b5704f8f6d9de420"
+  },
+  {
+   "path": "a/fete_anniv_repos.kci",
+   "size": 11610,
+   "sha256": "ea8df774d826dfb0367d169c5fa3cb1a9756ed65f7e94709868575d1f12af242"
+  },
+  {
+   "path": "a/fete_noel_cadeau.kci",
+   "size": 27258,
+   "sha256": "251aa457911d244bb54cb41fcebc107ea4f1b87cfb8143b64ee64a896968d4b4"
+  },
+  {
+   "path": "a/fete_noel_repos.kci",
+   "size": 12300,
+   "sha256": "ea301c4f9daa97c514abfbe680694ad678c57714cb623786b032455176815b4e"
+  },
+  {
+   "path": "a/fete_nouvelan_repos.kci",
+   "size": 11468,
+   "sha256": "26d434ba91549942d89b8d117e53989d5854484cf732d6af85063c846a407be6"
+  },
+  {
+   "path": "a/fete_nouvelan_sifflet.kci",
+   "size": 25200,
+   "sha256": "8bb5c432bb35f547dbb349fac897b917d50b195453c3be1307fc2fc0c4193b9c"
+  },
+  {
+   "path": "a/fete_valentin_coeur.kci",
+   "size": 25682,
+   "sha256": "f70eb7a218b5fdbda889d259388d366eb4b4128ee90864f301b926149f4ca9ef"
+  },
+  {
+   "path": "a/fete_valentin_repos.kci",
+   "size": 12328,
+   "sha256": "3c21700ef638efe7713f4e2c4e8fbcecf812fb2a98de5c410d5deb0fca8c957f"
+  },
+  {
    "path": "a/flaques_1_saute.kci",
    "size": 34264,
    "sha256": "3dcba72b07529b82c34a10bd42f7365258e4b9245019f2e0180f57fbdc471c34"
@@ -217,8 +257,8 @@
   },
   {
    "path": "a/geste_B3_pieds.kci",
-   "size": 10608,
-   "sha256": "285afacd0a2814faee70e23380bb9acb211b98b2ea0d3d2a27892c2664cae59a"
+   "size": 10880,
+   "sha256": "1ef3500778c75709041ab3e1bfe7fb6c4ac28d19ac75990dad10969bb6dbaa70"
   },
   {
    "path": "a/geste_B4_cape.kci",
@@ -498,7 +538,7 @@
   {
    "path": "p/ete.kci",
    "size": 96176,
-   "sha256": "e9bc68f2292a7ee688f70b56cd94bea4f5b0f368a2e817ff8e9aff390f615244"
+   "sha256": "1e1afb251cbed767b598c48d7d15e984a68270d7eaefddad0fa0e1ff2ab89369"
   },
   {
    "path": "p/hiver.kci",
@@ -508,7 +548,7 @@
   {
    "path": "p/printemps.kci",
    "size": 108810,
-   "sha256": "c1103238fa18f27391b7807eef10240bcf5f9bcbfaa747b96ea433bdca5f710e"
+   "sha256": "bf41a306f16e720340d166c1687df7df2c2ff752683ac03b6130d5bbd3229f15"
   },
   {
    "path": "x/bonhomme.kci",
@@ -519,6 +559,21 @@
    "path": "x/cerf_volant.kci",
    "size": 480,
    "sha256": "58756af276060ad6ce00f33a332df6a416e244dedebe5f47a87031c417f2e0a0"
+  },
+  {
+   "path": "x/ecureuil_assis.kci",
+   "size": 5242,
+   "sha256": "675bfc34a54189a5531e5cc5ccb0d10e8ee4d4cec6c483c27b3497ba0f637020"
+  },
+  {
+   "path": "x/ecureuil_court.kci",
+   "size": 5526,
+   "sha256": "628666695e2fc8968699dc2505fa9213d07d17e17febeba49a2605002cf08a1a"
+  },
+  {
+   "path": "x/grenouille.kci",
+   "size": 1964,
+   "sha256": "4173e9143bdf21b99e47679af71d1e6bc64768811a964ae65d57a7279556d8a8"
   },
   {
    "path": "x/hibou_pose.kci",
@@ -536,6 +591,16 @@
    "sha256": "0bd18bcae1f152013e0894f2de079358d1f7ee01349c9c3f52708d9542c27ad9"
   },
   {
+   "path": "x/libellule.kci",
+   "size": 702,
+   "sha256": "ebd571dd58d43c2f6fbbf9e9a7973720b4a741370307d88c435f025ca316e925"
+  },
+  {
+   "path": "x/libellule_bleue.kci",
+   "size": 702,
+   "sha256": "4604f5163adcac01860a75324cb134fc3e392d19a691333955608d6e5004e403"
+  },
+  {
    "path": "x/papillon.kci",
    "size": 724,
    "sha256": "65875c1865e434a2f0ddba8b2893d4cf3fdf233d81f6c9a0499132403cb4505b"
@@ -544,6 +609,16 @@
    "path": "x/poisson.kci",
    "size": 324,
    "sha256": "8b8ceb5b307c0aba12d57c0dc199775c1177f1b7869cbfa9059d823927c160cb"
+  },
+  {
+   "path": "x/rougegorge_pose.kci",
+   "size": 2278,
+   "sha256": "253c48d8d1089e50a39d5cf59c0f64a92dd773535c608911b8d1624985b261c3"
+  },
+  {
+   "path": "x/rougegorge_vol.kci",
+   "size": 1380,
+   "sha256": "2ba62e6e67822f0a172f9c9ecb59fcc2fe7bca39d81e413d691db6663a02084d"
   }
  ]
 }
