@@ -1,19 +1,19 @@
 {
- "version": 3,
- "date": "2026-12-03 17:12",
- "note": "anniversaire, Noël, nouvel an, Saint-Valentin, compagnons de saison",
+ "version": 4,
+ "date": "2026-12-04 15:31",
+ "note": "Ecran allume 1 h par appui, carte titre, page metro, lots 7-13",
  "firmware": {
   "path": "firmware.bin",
-  "size": 1304560,
-  "sha256": "b00f5eb21e8fb70cba8d9dbd3336a9b37f1a5037969b1dce4309dbb5e557aa66",
-  "app": "ddeb273dfb51de14bb1ed32f6be8be1830c161198c32846d036a1d02f6d7123d",
+  "size": 1561952,
+  "sha256": "3c72779eec26f5625718c9f58262b35ed5d0484a8c893472d95d63c90590a646",
+  "app": "ec6523399dbf29b63e2ace6628fc322bd762e638bdd653f009ccbbe8f2f01504",
   "env": "release"
  },
  "files": [
   {
    "path": "a/activites.json",
-   "size": 11236,
-   "sha256": "6c977980113bae575e8a6078f5e8b107f8335d235207f9f0767aea7e98ef1c48"
+   "size": 17436,
+   "sha256": "fc0d6949caf96df747ab73de78636f815eb5fc7c736747a59d83c002c62a5f5f"
   },
   {
    "path": "a/bonhomme_0_repos.kci",
@@ -66,6 +66,16 @@
    "sha256": "13065d3def1a8835492b78cf4eff0bc142be3e3d5eee3838b6b4e719a89e44da"
   },
   {
+   "path": "a/cache_parapluie.kci",
+   "size": 31318,
+   "sha256": "9c4c2f3b5ab2a88a6934288d124e23e5939d7edee482390ab7e6b282e71e20ef"
+  },
+  {
+   "path": "a/chante_pluie.kci",
+   "size": 33294,
+   "sha256": "65b672e7bfdb4049d3cd3964780b597a7825a01c8bc84158306b16547a80896e"
+  },
+  {
    "path": "a/chocolat_0_entree.kci",
    "size": 13344,
    "sha256": "6e5b3a86c2d4d2eecccb83ea2c280657e030f06445fd07626eefcbf7116cf4c5"
@@ -96,6 +106,16 @@
    "sha256": "7e1157ce549477c448b85772d07bf0e4b64cf61d08ae03387d6ff2d93e5ef80a"
   },
   {
+   "path": "a/danse_froid.kci",
+   "size": 38812,
+   "sha256": "4c50596d8e338deb0ed6726a341f61e2f6f0f725d9e1dd8555da840f713cde56"
+  },
+  {
+   "path": "a/danse_pluie.kci",
+   "size": 33590,
+   "sha256": "9509ead352b658893b26420aeb6bd66badf55a6ee298b15e5de5e3bbf53697c3"
+  },
+  {
    "path": "a/dodo_1_dort.kci",
    "size": 23924,
    "sha256": "37325ec09891489fca0b849d6ac3685f2d8818c646b9ffbb21c6151b03900ef5"
@@ -119,6 +139,11 @@
    "path": "a/etoiles_1_compte.kci",
    "size": 23484,
    "sha256": "9c77eb31978c8cd2ed3e6f452370be73a9c6ddf56a9bffcd8e9929df26a1da13"
+  },
+  {
+   "path": "a/eventail.kci",
+   "size": 34786,
+   "sha256": "1be3bf5a22487654052073771e5502ffa0703804b6a9a5945df35299d4a088d8"
   },
   {
    "path": "a/fatigue_B0.kci",
@@ -151,9 +176,39 @@
    "sha256": "3af019b579eeb388669c157ec52f9fa8ed6f941d7e3df7a68065fa1f04b818e2"
   },
   {
+   "path": "a/fatigue_B7.kci",
+   "size": 18978,
+   "sha256": "3f62a6d14194bcfe11c9e062204e7fba2804a22a36e4ba5e91e8f7e8be07323a"
+  },
+  {
+   "path": "a/fatigue_B8.kci",
+   "size": 21314,
+   "sha256": "16b89daf60da060202f67d3ac4c94b9b2b942fc62c3ce47e44bc29c9c53c70a3"
+  },
+  {
+   "path": "a/fete_anniv_applaudit.kci",
+   "size": 17040,
+   "sha256": "9fe6d8439ae2a724881f057918b2965d8700eb8d0f0f2299c984e2aa7f05e7bf"
+  },
+  {
+   "path": "a/fete_anniv_ballon.kci",
+   "size": 44662,
+   "sha256": "2f5da94415ac759b16eb11906cd1427cb0021f19aec90ffaf85317203a0f6eef"
+  },
+  {
    "path": "a/fete_anniv_gateau.kci",
    "size": 24526,
    "sha256": "54e323a93b5c78e56b5a0f726e1148b6b65b2b7db8fb5aa6b5704f8f6d9de420"
+  },
+  {
+   "path": "a/fete_anniv_marche.kci",
+   "size": 12068,
+   "sha256": "376890d6e1b114881175469a3284c55257390487e72f5beef98fe0c27f30d9d7"
+  },
+  {
+   "path": "a/fete_anniv_regard.kci",
+   "size": 10466,
+   "sha256": "22ee58ed1fe9ae44dffe9c6f23fd5c05eea257b42d5cdb907f39c1d77df5af03"
   },
   {
    "path": "a/fete_anniv_repos.kci",
@@ -161,14 +216,134 @@
    "sha256": "ea8df774d826dfb0367d169c5fa3cb1a9756ed65f7e94709868575d1f12af242"
   },
   {
+   "path": "a/fete_couple_bouquet.kci",
+   "size": 40186,
+   "sha256": "f76ef2de4b90226c6a1495992c1aa08a19bb86ab2c18d9d9a750f0313439a080"
+  },
+  {
+   "path": "a/fete_couple_marche.kci",
+   "size": 12820,
+   "sha256": "e8fde5cad5d1abbdc209770cf9e1e659892f92855d795b4c7567351a78366025"
+  },
+  {
+   "path": "a/fete_couple_regard.kci",
+   "size": 8226,
+   "sha256": "54f15aaaa844170db9498c77d2c03e2ab4e7a1198b23abc1999c55bf2564911f"
+  },
+  {
+   "path": "a/fete_couple_repos.kci",
+   "size": 12356,
+   "sha256": "fdc315abb43abcefcff2e33677ef94be1d131d4016d2441ed947e51e7455b851"
+  },
+  {
+   "path": "a/fete_couple_reve.kci",
+   "size": 23140,
+   "sha256": "7cb4f70ad705988a917beb24f40c2d5633936a81f9d19d383ed39fb1391228b6"
+  },
+  {
+   "path": "a/fete_galette_fin.kci",
+   "size": 9812,
+   "sha256": "fff7bd39a2e44d3cc16711d1e1c0934b9acc687756b40e3f73e9ea87d4717ad7"
+  },
+  {
+   "path": "a/fete_galette_joie.kci",
+   "size": 34942,
+   "sha256": "a4fa0999923f015f3cc937f2e33c97e0cd95cd32c2aad1d7fdebcc0f01f88c0b"
+  },
+  {
+   "path": "a/fete_galette_marche.kci",
+   "size": 15180,
+   "sha256": "ede67465572c12dd3454380cafbad3bfb99231a645bc9d19b5f7b35086de72cc"
+  },
+  {
+   "path": "a/fete_galette_part.kci",
+   "size": 37610,
+   "sha256": "5918682d962f779bbffc36ef151050313ff0a93ce2f399492ee63df80fc5ee46"
+  },
+  {
+   "path": "a/fete_galette_regard.kci",
+   "size": 13244,
+   "sha256": "be59b1f8626e1a90b6023672dda4354794e12d878d22d1c4d0f995520120450b"
+  },
+  {
+   "path": "a/fete_galette_repos.kci",
+   "size": 14710,
+   "sha256": "9cb7e4690095fe438b51193df99227aed3f8c669c22838b74bf7a318dff28b95"
+  },
+  {
+   "path": "a/fete_galette_salut.kci",
+   "size": 29096,
+   "sha256": "45d079a0a272bbdf208fd409fcaaf394d28faac7fa62e6a2e62885b55d91be31"
+  },
+  {
+   "path": "a/fete_halloween_bonbon.kci",
+   "size": 36222,
+   "sha256": "d580e44528a0add0f9ac0d102e9b00350b6a5eca113d248b7a646acd5bf3ddbb"
+  },
+  {
+   "path": "a/fete_halloween_bouh.kci",
+   "size": 27068,
+   "sha256": "c595fc3a36bdec211c447f6f8dfff8514c12b29fff3c4312f4d282168b894696"
+  },
+  {
+   "path": "a/fete_halloween_marche.kci",
+   "size": 12172,
+   "sha256": "55799c9ee7bc98d82e325ee7aedaa2beb4b88e441830445da14806b89dc82ea8"
+  },
+  {
+   "path": "a/fete_halloween_regard.kci",
+   "size": 10340,
+   "sha256": "bdad3502203cea62aaf3c0521dad2fb66c1c51f0cc37b4d44bf314536f59c225"
+  },
+  {
+   "path": "a/fete_halloween_repos.kci",
+   "size": 11770,
+   "sha256": "13560954d2fba55094049aefe1580318316c59c1ef3c78b2c6d067655a5ed857"
+  },
+  {
+   "path": "a/fete_noel_boule.kci",
+   "size": 31876,
+   "sha256": "951c37ff92db9a23c411098d03b26602b2bc34c25687b7edf0a7345be36fea52"
+  },
+  {
    "path": "a/fete_noel_cadeau.kci",
    "size": 27258,
    "sha256": "251aa457911d244bb54cb41fcebc107ea4f1b87cfb8143b64ee64a896968d4b4"
   },
   {
+   "path": "a/fete_noel_marche.kci",
+   "size": 12390,
+   "sha256": "b8b8e03eafb649c8e5a9677da15b1beca2ce6e988d41297a21894f01d42e6195"
+  },
+  {
+   "path": "a/fete_noel_regard.kci",
+   "size": 10992,
+   "sha256": "0b5b9a24d8ea6467c0f91fc36043f042db99de7693f66dae7981794953175375"
+  },
+  {
    "path": "a/fete_noel_repos.kci",
    "size": 12300,
    "sha256": "ea301c4f9daa97c514abfbe680694ad678c57714cb623786b032455176815b4e"
+  },
+  {
+   "path": "a/fete_noel_sucre.kci",
+   "size": 25414,
+   "sha256": "fa309b2f7cc76a73cd415ff36f1ef4927ba4ca280e57b1fa453e5c2d3fd4e07d"
+  },
+  {
+   "path": "a/fete_nouvelan_applaudit.kci",
+   "size": 16928,
+   "sha256": "44a0fbfc3ec82a3ffeb0491a9898386aecf92ee810b01d8e914a23345cf5118f"
+  },
+  {
+   "path": "a/fete_nouvelan_marche.kci",
+   "size": 12002,
+   "sha256": "05c99846b8d7195b9a64d0a6f222d965cf8f62a008dd34951fae389316e0f2dd"
+  },
+  {
+   "path": "a/fete_nouvelan_regard.kci",
+   "size": 10336,
+   "sha256": "a6d6a550cea6d49d55a3be8c1b2d18e0b99cae6524fce124a742da43ea0deebd"
   },
   {
    "path": "a/fete_nouvelan_repos.kci",
@@ -181,14 +356,69 @@
    "sha256": "8bb5c432bb35f547dbb349fac897b917d50b195453c3be1307fc2fc0c4193b9c"
   },
   {
+   "path": "a/fete_nouvelan_verre.kci",
+   "size": 31064,
+   "sha256": "91ef394c138ada7769177110a6b2b11d2b748b8361a062a19219f9d21b255b4a"
+  },
+  {
+   "path": "a/fete_paques_marche.kci",
+   "size": 13350,
+   "sha256": "f3bdb878aa44e63623cf95cc9b15548e62b564c48cfa2745270ed4d01c331736"
+  },
+  {
+   "path": "a/fete_paques_oeuf.kci",
+   "size": 41462,
+   "sha256": "a2967ffa19506a54b78d7230606d5a380a729abb268b21ebf126e645ab990c1f"
+  },
+  {
+   "path": "a/fete_paques_regard.kci",
+   "size": 11736,
+   "sha256": "89f02661d775e999a2b93ddafe8f019b8de13d292d6c09961afe2b95aa74f712"
+  },
+  {
+   "path": "a/fete_paques_repos.kci",
+   "size": 12910,
+   "sha256": "075a65eb43b065759bb34bc79ca0983d374bad4bec897c2f5bff5e9ff8a4c016"
+  },
+  {
+   "path": "a/fete_paques_saut.kci",
+   "size": 24452,
+   "sha256": "9fabd09b50de1b8008a6e0ca3d5925a735e7348a630e32d359d32c924b1294c4"
+  },
+  {
+   "path": "a/fete_valentin_bisous.kci",
+   "size": 24306,
+   "sha256": "bf83c1665793f42ee9a9c846028342d5e9ddaa8b980659d5c9776fa8f871c81f"
+  },
+  {
    "path": "a/fete_valentin_coeur.kci",
    "size": 25682,
    "sha256": "f70eb7a218b5fdbda889d259388d366eb4b4128ee90864f301b926149f4ca9ef"
   },
   {
+   "path": "a/fete_valentin_marche.kci",
+   "size": 12614,
+   "sha256": "db960fa9c25f79c61cf45ea93117d5d960c6749dc8283f39fec4bc32e44ceba6"
+  },
+  {
+   "path": "a/fete_valentin_regard.kci",
+   "size": 10786,
+   "sha256": "11f68ccd42730ac5e5d53b09770b85f79d85918aadecbc84f42d5ebf4ee6781e"
+  },
+  {
    "path": "a/fete_valentin_repos.kci",
    "size": 12328,
    "sha256": "3c21700ef638efe7713f4e2c4e8fbcecf812fb2a98de5c410d5deb0fca8c957f"
+  },
+  {
+   "path": "a/fete_valentin_rougit.kci",
+   "size": 17894,
+   "sha256": "278304e20f4989799b40af8ae3c34f6d20ed655c37cfa138952ff38199761347"
+  },
+  {
+   "path": "a/feuille.kci",
+   "size": 32124,
+   "sha256": "64a04ab9113c7765b298a2dea03b60771bec549b119781754665695fa18041af"
   },
   {
    "path": "a/flaques_1_saute.kci",
@@ -257,8 +487,8 @@
   },
   {
    "path": "a/geste_B3_pieds.kci",
-   "size": 10880,
-   "sha256": "1ef3500778c75709041ab3e1bfe7fb6c4ac28d19ac75990dad10969bb6dbaa70"
+   "size": 37306,
+   "sha256": "efa15b10ed76fc6ff970ce0bf131175fd29bbd4c433d677a41e088cb38118373"
   },
   {
    "path": "a/geste_B4_cape.kci",
@@ -321,9 +551,49 @@
    "sha256": "476ca97d9c9525730f7009a65e6da4020932d168454a84af30edf428e920853f"
   },
   {
+   "path": "a/geste_B7_clin.kci",
+   "size": 19580,
+   "sha256": "9672594c9b39331af9f71b00e49cbd15d2c4ec9cf7d130e8e78d5543aa5c32f8"
+  },
+  {
+   "path": "a/geste_B7_ouf.kci",
+   "size": 20198,
+   "sha256": "e2e849ce2c2f2bdfa62e9d95b879637a06bca00b2799c85188795363c9f63a3f"
+  },
+  {
+   "path": "a/geste_B8_frisson.kci",
+   "size": 20302,
+   "sha256": "d619f119acb2d666c7c6fc5346b9aba3455f4f96f0d02c16d3329bd4fb3c3b3e"
+  },
+  {
+   "path": "a/geste_B8_regard.kci",
+   "size": 12796,
+   "sha256": "3e528312879db886f828b47ac425d75944590dd8e2ca4b39a5a93d202cd7f5e6"
+  },
+  {
+   "path": "a/geste_B8_souffle.kci",
+   "size": 22380,
+   "sha256": "7297cb38ca9f2e38300e347d8cec1edd56bbdefd1e2956b54688edd0ee4ffdd1"
+  },
+  {
+   "path": "a/geste_dodo_nage.kci",
+   "size": 32730,
+   "sha256": "68e1379ce488e23af5e80b29aded1a3282a5eb159bbd37424452373589607d26"
+  },
+  {
+   "path": "a/geste_dodo_oeil.kci",
+   "size": 46478,
+   "sha256": "aa4ac934a5d7512c87655cf39a09acb44e9d4f72e94b2be4191fca6b8da5d86c"
+  },
+  {
    "path": "a/geste_dodo_remue.kci",
    "size": 20606,
    "sha256": "5ba0b795f1ce9e7f8ee0851b27a62a9d6c23a2f30de68bbb34e276617a63e756"
+  },
+  {
+   "path": "a/geste_dodo_reve.kci",
+   "size": 32534,
+   "sha256": "90276137f8a59c606bc5bd7ee3a468bc2740bffff1a3a8f2fec08713a67bb56a"
   },
   {
    "path": "a/geste_neige_regard.kci",
@@ -334,6 +604,16 @@
    "path": "a/geste_neige_souffle.kci",
    "size": 10886,
    "sha256": "4e6098f19f6badcf4d00e56d005ba789ea0cf36c5003512607091d83f98ba169"
+  },
+  {
+   "path": "a/gouter.kci",
+   "size": 38058,
+   "sha256": "f48cab1649d144b15b7a09c6f7de5409befe382a8582c560b69c994d8ef08d58"
+  },
+  {
+   "path": "a/goutte_nez.kci",
+   "size": 32666,
+   "sha256": "e4dd84891b42dae3bf510c50232c5a3463a58bdc972c6589b47c428d9ca13c9d"
   },
   {
    "path": "a/lanterne_1_regarde.kci",
@@ -381,6 +661,11 @@
    "sha256": "7339f9053fb74326db3fc41a8edcf9856fd40c0822454d0aab93bf425fecc23e"
   },
   {
+   "path": "a/lutte_tempete.kci",
+   "size": 30006,
+   "sha256": "dd3ad3e48c7d6d97b24c2fe5535dc0ec17b7d8b98291f9e496772fce378904c5"
+  },
+  {
    "path": "a/marche_B0.kci",
    "size": 11134,
    "sha256": "6142d720bf6d1530b8c9255a5c517677be3405486873b91f402c1c91da20b433"
@@ -416,9 +701,39 @@
    "sha256": "728dd0aaddeb5b24e425da5d1d35796550abd804e0e17a219ef819b3a9dbc404"
   },
   {
+   "path": "a/marche_B7.kci",
+   "size": 14088,
+   "sha256": "5de6cede858e4da1499085853bcbac323d45e09728b0b170b3ebe359c580b44b"
+  },
+  {
+   "path": "a/marche_B8.kci",
+   "size": 15154,
+   "sha256": "5b614e79c22f29e57fb601027333ae7b4b7a60f61007b56c27cb7eaf460a6d01"
+  },
+  {
+   "path": "a/moulin_0_entree.kci",
+   "size": 15636,
+   "sha256": "96b46222ec187e80262867fc849998c69f38fe1f1e30c1b0c1e83f2f9eec49df"
+  },
+  {
+   "path": "a/moulin_1_tourne.kci",
+   "size": 19100,
+   "sha256": "5127a8cf287e83863f6ff09a6c591e7a4cd90c13505091cb75f6b7126a24764e"
+  },
+  {
+   "path": "a/moulin_2_sortie.kci",
+   "size": 19010,
+   "sha256": "b83e8c9c85c0072cc90c2c9a3501696fe98e825dd73a87cdea563c51a8cdea61"
+  },
+  {
    "path": "a/parapluie_eclair_sursaut.kci",
    "size": 18142,
    "sha256": "c2bacff0ed1f17129b312800e206a1c762ff384d70d2a1b3463413c2bd180daa"
+  },
+  {
+   "path": "a/pasteque.kci",
+   "size": 42026,
+   "sha256": "6a3aae164642693305a90ad0b400469e63f95a32d3337043d917bb4a06148187"
   },
   {
    "path": "a/peche_0_entree.kci",
@@ -454,6 +769,11 @@
    "path": "a/sieste_2_sortie.kci",
    "size": 36946,
    "sha256": "4cbadb82e21dfef754a8b7a844bb49c3582515b156047b1e4925f7ee413a50a7"
+  },
+  {
+   "path": "a/soupe.kci",
+   "size": 49294,
+   "sha256": "83f5a1a55c9b7f4cb544f890bd4163bb1826614c695e4eb4cbee4f058bd7e724"
   },
   {
    "path": "c/brouillard.kci",
@@ -531,9 +851,24 @@
    "sha256": "c035b5243f62780cbfe03831e04ca594ae5026051e993b95fd12460e997a7d33"
   },
   {
+   "path": "o/B7.kci",
+   "size": 13734,
+   "sha256": "9391f296cd4d8c872574191cb4da733abfb61fd04478cdb7c38b9f4f5da96ae5"
+  },
+  {
+   "path": "o/B8.kci",
+   "size": 14762,
+   "sha256": "0ae6a0c0d85e7bc255135e9e8a7ed90b46f631b4932b85724ca798b521023f5d"
+  },
+  {
    "path": "p/automne.kci",
    "size": 94854,
    "sha256": "ba15528a088b5c16baee8795ffb042badeec22744306f0a238d7e068f01bfa5a"
+  },
+  {
+   "path": "p/cerisiers.kci",
+   "size": 108810,
+   "sha256": "7bcaf305cf1be9f275e7d1331f789f289c185838e4d889719bac84a89a4ec26d"
   },
   {
    "path": "p/ete.kci",
@@ -541,9 +876,19 @@
    "sha256": "1e1afb251cbed767b598c48d7d15e984a68270d7eaefddad0fa0e1ff2ab89369"
   },
   {
+   "path": "p/halloween.kci",
+   "size": 95622,
+   "sha256": "f79dbb04e2807d6ce345f881e8ea7cf3555cfe81208e0561cc8d8dc2fee09dd0"
+  },
+  {
    "path": "p/hiver.kci",
    "size": 91894,
    "sha256": "67febf710c43539f23dac8018c7eb6adc742c85ba806102a096433eff59820df"
+  },
+  {
+   "path": "p/noel.kci",
+   "size": 92010,
+   "sha256": "d7e4c4523be15e39943f79f80e8cf5cdbe52431eef2a4a7dfd372caf983592df"
   },
   {
    "path": "p/printemps.kci",
@@ -554,6 +899,16 @@
    "path": "x/bonhomme.kci",
    "size": 756,
    "sha256": "b302bd2c45a70db37c0a6c6064d50b10278615c392596787f44bc481b0f36462"
+  },
+  {
+   "path": "x/cane.kci",
+   "size": 3234,
+   "sha256": "ff47b28983be1e99b204e7f8a7e7167b85e2fca9307c19de9e2dab26f780f191"
+  },
+  {
+   "path": "x/caneton.kci",
+   "size": 170,
+   "sha256": "c743804b90a71608ff14eea466ccd43a4a3e5bf7d261784a187590ee2eb5c267"
   },
   {
    "path": "x/cerf_volant.kci",
@@ -569,6 +924,11 @@
    "path": "x/ecureuil_court.kci",
    "size": 5526,
    "sha256": "628666695e2fc8968699dc2505fa9213d07d17e17febeba49a2605002cf08a1a"
+  },
+  {
+   "path": "x/escargot.kci",
+   "size": 3046,
+   "sha256": "5c0b91d23c2fbe6788eee2b336a65e0f8c9f017ad786a521c3c730311bb89f7b"
   },
   {
    "path": "x/grenouille.kci",
